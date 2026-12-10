@@ -1,4 +1,4 @@
-*no_save.*
+*no_save*
 /.idea
 **/.ipynb_checkpoints
 **/logs
